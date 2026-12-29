@@ -1,0 +1,59 @@
+GUNSMITH ONLY 1.0.0 — SPT 5.0.1
+================================
+Mod independente de servidor. Não precisa de Raid Essentials nem BepInEx.
+GUID: local.gunsmithonly.spt5. Compatibilidade declarada: exatamente 5.0.1.
+
+O QUE FAZ
+- Por defeito substitui a entrega da arma por 10 eliminações de qualquer
+  inimigo, com o modelo de arma exigido pela missão (sem acessórios específicos).
+- Os contadores não exigem um mapa, parte do corpo, hora, distância ou uma só raid.
+- Abrange apenas os 26 IDs Gunsmith/Gunsmith Master expostos pela API 5.0.1
+  que pertençam ao Mechanic e tenham objetivos de arma reconhecidos.
+- Não altera recompensas, XP, reputação, condições de desbloqueio, outras
+  missões, loot, bots ou spawns. Mantém outros objetivos de conclusão existentes.
+- Se a missão já tem um contador de eliminações, dependências de visibilidade,
+  ou uma arma/estrutura de objetivo desconhecida, o mod ignora-a por segurança.
+- Os novos objetivos têm IDs determinísticos, e o texto objetivo é gerado em
+  português nos idiomas pt e em inglês nos outros idiomas. Os diálogos e as
+  descrições narrativas originais do Mechanic continuam iguais, podendo ainda
+  mencionar montar/entregar uma arma. A classe de arma é validada na base de dados;
+  modelos alternativos só contam quando constam do objetivo original.
+
+INSTALAÇÃO
+1. Fecha o jogo e servidor.
+2. Guarda uma cópia da pasta de perfis SPT_Runtime/user/profiles.
+3. Remove o QCAdjustments ou desativa especificamente as suas alterações
+   Gunsmith; não uses dois mods a substituir os mesmos objetivos.
+4. Extrai SPT_Runtime do ZIP para a raiz da instalação. O caminho final é:
+   SPT_Runtime/user/mods/GunsmithOnly/GunsmithOnly.dll
+   SPT_Runtime/user/mods/GunsmithOnly/config.json
+5. Arranca o servidor e verifica a linha [Gunsmith Only] Updated ... quests.
+   Se a contagem for zero ou existirem skips, ativa verboseLogging e envia a
+   consola para diagnóstico. Não é necessário instalar DLL de cliente.
+
+CONFIG.JSON
+enabled: true (false = não alterar nenhuma missão)
+replace_task: true (só eliminações); false (entrega original + eliminações)
+kills: 10 (inteiro 1 a 1000)
+verboseLogging: false (uma linha de resumo; true mostra informação por quest)
+Fecha jogo/servidor e reinicia depois de editar. Não é preciso recompilar.
+
+PERFIS E LIMITAÇÕES
+Não reescreve ficheiros de perfis nem concede progresso automaticamente.
+Alterar condições numa missão já aceite pode deixar contadores antigos ou
+requerer aceitar uma missão nova. Uma missão concluída não é reaberta. Para
+experimentar, usa uma cópia do perfil e uma Gunsmith ainda não aceite.
+Evita alterar o modo ou a quantidade de eliminações a meio de uma missão.
+Para desinstalar, fecha jogo/servidor e remove a pasta GunsmithOnly; a estrutura
+original regressa no próximo arranque, mas o progresso já guardado pode não ser
+reversível sem uma cópia de segurança. Não testado numa instalação real, nem Fika.
+
+VALIDAÇÃO
+Código original, inspirado na funcionalidade Gunsmith do QCAdjustments
+(ScidaJ / RootsNine). Não inclui código fonte do QCAdjustments.
+Referências de compilação: pacotes SPTushonka.Server.Core/DI/Common 5.0.1.
+Testes de lógica com missões sintéticas e classes reais da API, não raids reais.
+Consulte VALIDACAO.txt. O código-fonte e os testes estão incluídos.
+Compilar com .NET SDK 10:
+dotnet build src/GunsmithOnly/GunsmithOnly.csproj -c Release
+dotnet run --project tests/GunsmithOnly.Tests -c Release -- SPT_Runtime/user/mods/GunsmithOnly/config.json

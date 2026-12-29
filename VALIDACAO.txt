@@ -1,0 +1,63 @@
+  GunsmithOnly -> /workspace/scratch/b32982368d7a/GunsmithOnly-1.0.0/src/GunsmithOnly/bin/Release/net10.0/GunsmithOnly.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.10
+PASS: server identity
+PASS: SPT version exact
+PASS: 26 API Gunsmith IDs
+PASS: default settings
+PASS: allowlisted 63987301e11ec11ff5504036
+PASS: allowlisted 5b477f7686f7744d1b23c4d2
+PASS: allowlisted 64f83bcdde58fc437700d8fa
+PASS: allowlisted 64f83bd983cfca080a362c82
+PASS: allowlisted 64f83bb69878a0569d6ecfbe
+PASS: allowlisted 5ae3267986f7742a413592fe
+PASS: allowlisted 639872f9decada40426d3447
+PASS: allowlisted 5ac244eb86f7741356335af1
+PASS: allowlisted 5ac242ab86f77412464f68b4
+PASS: allowlisted 5ae3277186f7745973054106
+PASS: allowlisted 5b47799d86f7746c5d6a5fd8
+PASS: allowlisted 5ac2426c86f774138762edfe
+PASS: allowlisted 676529af9c90953d090882e7
+PASS: allowlisted 5b47825886f77468074618d3
+PASS: allowlisted 5ae3270f86f77445ba41d4dd
+PASS: allowlisted 5ae3280386f7742a41359364
+PASS: allowlisted 5ac23c6186f7741247042bad
+PASS: allowlisted 5b477b6f86f7747290681823
+PASS: allowlisted 5ac244c486f77413e12cf945
+PASS: allowlisted 5b47749f86f7746c5d6a5fd4
+PASS: allowlisted 639872fe8871e1272b10ccf6
+PASS: allowlisted 639872fc93ae507d5858c3a6
+PASS: allowlisted 639872fa9b4fb827b200d8e5
+PASS: allowlisted 5ae327c886f7745c7b3f2f3f
+PASS: allowlisted 5ac2428686f77412450b42bf
+PASS: allowlisted 639873003693c63d86328f25
+PASS: prepare is nonmutating
+PASS: replace only weapon objective
+PASS: correct outer and inner counts
+PASS: kill target and exact weapon
+PASS: no attachment restrictions; accumulates across raids
+PASS: distinct stable IDs
+PASS: deterministic ID
+PASS: reward and unlock references unchanged
+PASS: replace weapon assembly presentation
+PASS: no duplicate counter
+PASS: both mode preserves original condition
+PASS: non-Gunsmith unchanged
+PASS: disabled unchanged
+PASS: unknown weapon fails closed
+PASS: unsupported condition fails closed
+PASS: other trader unchanged
+PASS: dependent condition skipped
+PASS: weapon handover supported
+PASS: unrelated finish objective preserved
+PASS: PT objective localization
+PASS: SPT lazy localization works
+PASS: already loaded locale updated
+PASS: serialized API outer condition
+PASS: serialized API kill condition
+PASS: invalid config rejected
+ALL TESTS PASSED

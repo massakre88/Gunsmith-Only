@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>net10.0</TargetFramework><Version>1.0.0</Version><AssemblyName>GunsmithOnly</AssemblyName><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies><Deterministic>true</Deterministic></PropertyGroup>
+ <ItemGroup><PackageReference Include="SPTushonka.Server.Core" Version="5.0.1"/><PackageReference Include="SPTushonka.DI" Version="5.0.1"/><PackageReference Include="SPTushonka.Common" Version="5.0.1"/></ItemGroup>
+</Project>
